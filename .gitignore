@@ -1,0 +1,12 @@
+node_modules/
+.browser-cache/
+release/
+artifacts/
+.env*
+*.pem
+*.key
+*.pfx
+*.p12
+*.dragonpack
+*.zip
+**/__pycache__/

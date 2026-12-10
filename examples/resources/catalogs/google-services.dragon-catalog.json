@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "id": "google-services",
+  "apps": [
+    {
+      "id": "gemini-web",
+      "name": "Gemini",
+      "description": "Un espace pour vos idées",
+      "category": "IA et création",
+      "url": "https://gemini.google.com/",
+      "requiresSignIn": true,
+      "color": "#9dabff"
+    },
+    {
+      "id": "google-search",
+      "name": "Google",
+      "description": "Chercher sur le Web",
+      "category": "Recherche",
+      "url": "https://www.google.com/",
+      "requiresSignIn": false,
+      "color": "#72a9ff"
+    }
+  ]
+}

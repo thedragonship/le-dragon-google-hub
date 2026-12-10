@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "id": "dragon-dark",
+  "name": "Dragon · Nuit",
+  "colors": {
+    "background": "#101318",
+    "surface": "#191e27",
+    "raised": "#252d3a",
+    "text": "#f2f4fa",
+    "muted": "#a5b0c4",
+    "border": "#384253",
+    "accent": "#ee5269",
+    "success": "#8acaae",
+    "warning": "#edc479",
+    "danger": "#ff7f91"
+  },
+  "metrics": {
+    "fontSize": 18,
+    "controlHeight": 48,
+    "tabHeight": 54,
+    "siteIconSize": 36,
+    "radius": 14
+  }
+}

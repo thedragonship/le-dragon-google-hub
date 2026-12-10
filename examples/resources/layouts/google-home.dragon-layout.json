@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "id": "google-home",
+  "title": "Votre Google Hub",
+  "sections": [
+    {
+      "id": "main-prompt",
+      "type": "prompt",
+      "title": "Que voulez-vous faire ?"
+    },
+    {
+      "id": "launchpad",
+      "type": "apps",
+      "title": "Vos applications",
+      "columns": 4
+    }
+  ]
+}

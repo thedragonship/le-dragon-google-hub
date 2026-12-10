@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "product": "le-dragon-google-hub",
+  "repository": "thedragonship/le-dragon-google-hub",
+  "state": "not-published",
+  "sequence": 1,
+  "proposedVersion": "0.3.0",
+  "kind": "application",
+  "privateKeysInRepository": false,
+  "prerequisites": [
+    "Publisher creates and safeguards two distinct encrypted signing keys in Studio",
+    "Public trust configuration embedded in the initial Hub distribution",
+    "Finish and verify updater integration and full Windows replacement launcher",
+    "Compile the exact source and test the exact final Windows package",
+    "Verify actual Google login manually",
+    "Create draft with signed stable.json and application.zip, inspect, publish"
+  ],
+  "requiredAssets": ["stable.json", "application.zip"],
+  "guide": "docs/RELEASE_GUIDE.md"
+}
